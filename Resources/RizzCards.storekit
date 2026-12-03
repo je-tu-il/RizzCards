@@ -1,0 +1,71 @@
+{
+  "identifier": "com.jetuil.rizzcards.storekit",
+  "products": [],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_storefront": "USA"
+  },
+  "subscriptionGroups": [
+    {
+      "id": "PRO_GROUP",
+      "localizations": [],
+      "name": "Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "4.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "SUB0001",
+          "introductoryOffer": {
+            "internalID": "INTRO0001",
+            "paymentMode": "free",
+            "subscriptionPeriod": "P3D"
+          },
+          "localizations": [
+            {
+              "description": "3-day free trial, then $4.99/week",
+              "displayName": "Weekly Rizz Pro",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.jetuil.rizzcards.weekly",
+          "recurringSubscriptionPeriod": "P1W",
+          "referenceName": "Weekly Rizz Pro",
+          "subscriptionGroupID": "PRO_GROUP",
+          "type": "RecurringSubscription"
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "34.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "SUB0002",
+          "introductoryOffer": {
+            "internalID": "INTRO0002",
+            "paymentMode": "free",
+            "subscriptionPeriod": "P3D"
+          },
+          "localizations": [
+            {
+              "description": "Save 86% \u00b7 Unlimited access",
+              "displayName": "Yearly Rizz Pro",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.jetuil.rizzcards.yearly",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Yearly Rizz Pro",
+          "subscriptionGroupID": "PRO_GROUP",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
